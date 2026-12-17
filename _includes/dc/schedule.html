@@ -235,35 +235,108 @@ The schedule for the different curricula are listed here:
 
 <div class="row">
   <div class="col-md-6">
-    <h5>Day 1</h5>
+    <h3><font color="red">Tuesday | Feb 2, 2027</font> <font color="black">[DAY 1]</font></h3>
     <table class="table table-striped">
       <tr>
-	<td>Before starting</td>
-	<td><a href="{{ site.pre_survey }}{{ site.github.project_title }}" target="_blank">Pre-workshop survey</a></td>
+	      <td>Before starting</td>
+	      <td><a href="{{ site.pre_survey }}{{ site.github.project_title }}" target="_blank">Pre-workshop survey</a></td>
       </tr>
-      <tr><td>Morning</td> <td> <a href="https://datacarpentry.org/spreadsheets-socialsci/">Data Organization in Spreadsheets</a></td></tr>
-      <tr><td> </td><td><a href="https://datacarpentry.org/openrefine-socialsci/">OpenRefine for Data Cleaning</a></td></tr>
-      <tr><td>Afternoon</td><td><a href="https://datacarpentry.org/r-socialsci/">Introduction to R</a></td></tr>
-      <tr> <td>Evening</td> <td>END</td> </tr>
+      <tr>
+        <td>9:00 AM</td> <td><a href="https://datacarpentry.github.io/spreadsheets-socialsci/">Data Organization in Spreadsheets for Social Scientists
+  </a></td>
+      </tr>
+      <tr>
+        <td>10:15 AM</td> <td>Coffee Break ☕️</td></tr>
+      <tr>
+        <td>10:30 AM</td> <td><a href="https://datacarpentry.github.io/spreadsheets-socialsci/"><i>Continuation of</i> Data Organization in Spreadsheets for Social Scientists
+ </a></td>
+      </tr>
+      <tr><td>12:00 PM</td> <td>Lunch Break 🍽️</td></tr>
+      <tr>
+        <td>1:00 PM</td> <td><a href="https://datacarpentry.github.io/openrefine-socialsci/">OpenRefine for Social Science Data
+</a></td>
+      </tr>
+      <tr>
+        <td>2:15 PM</td> <td>Coffee Break ☕️</td>
+      </tr>
+      <tr>
+        <td>2:30 PM</td> <td><a href="https://datacarpentry.github.io/openrefine-socialsci/"><i>Continuation of</i> OpenRefine for Social Science Data</a></td>
+      </tr>
+      <tr>
+        <td>3:45 PM</td> <td>Coffee Break ☕️</td>
+      </tr>
+      <tr>
+          <td>4:00 PM</td>
+          <td><a href="https://datacarpentry.github.io/r-socialsci/">Introduction to R for Social Scientists</a></td>
+      </tr>
+      <tr>
+        <td>5:00 PM</td> <td>End of Day 1</td>
+      </tr>
     </table>
   </div>
   <div class="col-md-6">
-    <h5>Day 2</h5>
+    <h3><font color="red">Wednesday | Feb 3, 2027</font> <font color="black">[DAY 2]</font></h3>
     <table class="table table-striped">
-      <tr> <td>Morning</td> <td><a href="https://datacarpentry.org/r-socialsci/">Continuation of R: Data Analysis & Visualization</a></td></tr>
-      <tr> <td>Afternoon</td><td><a href="https://datacarpentry.org/sql-socialsci/">Data Management with SQL</a></td></tr>
+      <tr> <td>9:00 AM</td>
+           <td>Wrap-up Day 1</td>
+      </tr>
+      <tr> <td>9:15 AM</td> 
+           <td><a href="https://datacarpentry.github.io/r-socialsci/02-starting-with-data.html">Starting with Data in R</a></td>
+      </tr>
+      <tr> <td>10:15 AM</td> <td>Coffee Break ☕️</td></tr>
+      <tr> <td>10:30 AM</td> 
+        <td>
+          {% if site.flavor == "r" %}
+          <a href="https://datacarpentry.github.io/r-socialsci/03-dplyr.html">Data Wrangling with dplyr</a>
+          {% elsif site.flavor == "python" %}
+          <a href="https://datacarpentry.org/python-ecology-lesson/">Introduction to Python</a>
+          {% else %}
+          {% include warning-flavor.html %}
+          {% endif %}
+        </td>
+      </tr>
+      <tr> <td>12:00 PM</td> <td>Lunch Break 🍽️</td></tr>
+      <tr> <td>1:00 PM</td> 
+        <td>
+          {% if site.flavor == "r" %}
+          <a href="https://datacarpentry.github.io/r-socialsci/04-tidyr.html">Data Wrangling with tidyr</a>
+          {% elsif site.flavor == "python" %}
+          <a href="https://datacarpentry.org/python-ecology-lesson/">Data analysis and Visualization in Python</a>
+          {% else %}
+          {% include warning-flavor.html %}
+          {% endif %}
+        </td>
+      </tr>
+      <tr> <td>2:15 PM</td> <td>Coffee Break ☕️</td></tr>
       <tr>
-	<td>Evening</td>
-	<td><a href="{{ site.post_survey }}{{ site.github.project_title }}" target="_blank">Post-workshop survey</a></td>
+        <td>2:30 PM</td> 
+        <td>
+          {% if site.flavor == "r" %}
+          <a href="https://datacarpentry.github.io/r-socialsci/05-ggplot2.html/">Data Visualisation with ggplot2</a>
+          {% elsif site.flavor == "python" %}
+          <a href="https://datacarpentry.org/python-ecology-lesson/">Continuation of Data analysis and Visualization in Python</a>
+          {% else %}
+          {% include warning-flavor.html %}
+          {% endif %}
+        </td>
       </tr>
       <tr>
-	<td> </td>
-	<td> END </td>
+        <td>3:45 PM</td> <td>Coffee Break ☕️</td>
+      </tr>
+      <tr> <td>4:00 PM</td> 
+           <td><a href="https://datacarpentry.github.io/r-socialsci/06-rmarkdown.html">Getting started with R Markdown</a></td>
+      </tr>
+
+      <tr>
+        <td>4:30 PM</td> <td>Workshop Reflection and Wrap-up + <a href="{{ site.post_survey }}{{ site.github.project_title }}" target="_blank">Post-workshop survey</a></td>
+      </tr>
+      <tr>
+        <td> 5:00 PM</td>
+        <td> End of Day 2 </td>
       </tr>
     </table>
   </div>
 </div>
-
 
 {% elsif site.curriculum == "dc-geospatial" %}
 
